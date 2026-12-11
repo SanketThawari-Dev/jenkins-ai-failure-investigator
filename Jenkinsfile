@@ -4,7 +4,7 @@ pipeline {
 
     environment {
         AWS_REGION = 'ap-south-1'
-        S3_BUCKET = 'jenkins-ai-investigator-2026'
+        S3_BUCKET = 'jenkins-ai-investigator-sanket-2026'
         APP_NAME = 'employee-app'
     }
 
